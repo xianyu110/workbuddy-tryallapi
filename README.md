@@ -7,7 +7,8 @@
 **Base URL (OpenAI-compatible):** `https://tryallapi.com/v1`  
 **Pricing:** USD pay-as-you-go (top-up from ~$1; official list price × group multiplier). See [pricing](https://tryallapi.com/pricing).  
 **Docs:** [docs.tryallapi.com](https://docs.tryallapi.com/) · [Apifox](https://5oq7d57fbk.apifox.cn)  
-**Contact:** bgnwd15@gmail.com  
+**Verified model hub (CN):** [xianyu110.github.io/tryallapi-hub](https://xianyu110.github.io/tryallapi-hub/)  
+**Contact:** [contact form](https://github.com/xianyu110/tryallapi/issues/new?template=contact.yml)  
 
 > Third-party aggregator — **not** affiliated with OpenAI, Anthropic, or Google. **Never commit API keys.** Model count and prices change; trust the live console.
 
@@ -108,4 +109,5 @@ WorkBuddy 负责干活，tryallapi 负责供“脑子”。一个 Key 把 GPT-6�
 
 👉 立即注册：[tryallapi.com](https://tryallapi.com/)
 📖 接口文档：[tryallapi 文档](https://5oq7d57fbk.apifox.cn)
+📊 全模型实测汇总（278 篇专文 + 实操截图）：[tryallapi-hub](https://xianyu110.github.io/tryallapi-hub/)
 💬 有问题可以加客服 QQ：1002569303
